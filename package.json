@@ -1,0 +1,14 @@
+{
+  "name": "deadfall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DEADFALL // Parallax — authoritative 2D tactical research instrument",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "selftest": "node scripts/selftest.js"
+  },
+  "dependencies": {
+    "ws": "^8.21.0"
+  }
+}
